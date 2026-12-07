@@ -209,10 +209,10 @@ registerForm.addEventListener(
         }
 
 
-        if (password.length < 6) {
+        if (password.length < 8) {
 
             showMessage(
-                "Password must contain at least 6 characters.",
+                "Password must contain at least 8 characters.",
                 "error"
             );
 
